@@ -1,12 +1,12 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-02T08:05:25+00:00",
+  "zeit": "2026-12-02T16:06:41+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 895,
+     "preis": 893,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
@@ -14,16 +14,15 @@
      "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-17&returnDate=2027-02-24&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
-     "preis": 782,
-     "flugPreis": 257,
-     "hotelPreis": 525,
+     "preis": 881,
+     "flugPreis": 258,
+     "hotelPreis": 623,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
-     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (75 € pro Nacht)",
+     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (89 € pro Nacht)",
      "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-17%20through%202027-02-24&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA",
-     "stand": "2026-11-30T19:58:54+00:00"
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA"
     }
    },
    "zehn": {
@@ -50,8 +49,6 @@
    }
   },
   "fehler": [
-   "1 Woche: kein Hotelpreis bei Google Hotels",
-   "10 Tage: kein Flugpreis bei Google Flüge",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -347,6 +344,17 @@
    "woche": {
     "p": 895,
     "e": null
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-02T16:06:41+00:00",
+   "woche": {
+    "p": 893,
+    "e": 881
    },
    "zehn": {
     "p": 1222,
