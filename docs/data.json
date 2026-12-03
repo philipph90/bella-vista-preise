@@ -1,12 +1,12 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-03T08:09:19+00:00",
+  "zeit": "2026-12-03T16:21:36+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 942,
+     "preis": 943,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
@@ -51,6 +51,7 @@
   },
   "fehler": [
    "1 Woche: kein Hotelpreis bei Google Hotels",
+   "10 Tage: kein Flugpreis bei Google Flüge",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -378,6 +379,17 @@
    "zeit": "2026-12-03T08:09:19+00:00",
    "woche": {
     "p": 942,
+    "e": null
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-03T16:21:36+00:00",
+   "woche": {
+    "p": 943,
     "e": null
    },
    "zehn": {
