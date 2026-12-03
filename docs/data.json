@@ -1,12 +1,12 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-02T20:55:50+00:00",
+  "zeit": "2026-12-03T08:09:19+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 893,
+     "preis": 942,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
@@ -22,7 +22,8 @@
      "naechte": 7,
      "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (89 € pro Nacht)",
      "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-17%20through%202027-02-24&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA"
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA",
+     "stand": "2026-12-02T20:55:50+00:00"
     }
    },
    "zehn": {
@@ -49,6 +50,7 @@
    }
   },
   "fehler": [
+   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -366,6 +368,17 @@
    "woche": {
     "p": 893,
     "e": 881
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-03T08:09:19+00:00",
+   "woche": {
+    "p": 942,
+    "e": null
    },
    "zehn": {
     "p": 1222,
