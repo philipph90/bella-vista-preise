@@ -1,6 +1,6 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-04T06:59:32+00:00",
+  "zeit": "2026-12-04T14:56:40+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
@@ -14,21 +14,20 @@
      "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-24&returnDate=2027-03-03&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
-     "preis": 881,
-     "flugPreis": 258,
-     "hotelPreis": 623,
-     "abflug": "2027-02-17",
-     "rueckkehr": "2027-02-24",
+     "preis": 751,
+     "flugPreis": 247,
+     "hotelPreis": 504,
+     "abflug": "2027-02-24",
+     "rueckkehr": "2027-03-03",
      "naechte": 7,
-     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (89 € pro Nacht)",
-     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-17%20through%202027-02-24&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA",
-     "stand": "2026-12-02T20:55:50+00:00"
+     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über ZenHotels.com (72 € pro Nacht, nur Frühstück)",
+     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-24%20through%202027-03-03&hl=de&curr=EUR",
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA"
     }
    },
    "zehn": {
     "pauschal": {
-     "preis": 1222,
+     "preis": 1256,
      "abflug": "2027-02-21",
      "rueckkehr": "2027-03-01",
      "naechte": 8,
@@ -50,7 +49,6 @@
    }
   },
   "fehler": [
-   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -415,6 +413,17 @@
    },
    "zehn": {
     "p": 1222,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-04T14:56:40+00:00",
+   "woche": {
+    "p": 947,
+    "e": 751
+   },
+   "zehn": {
+    "p": 1256,
     "e": null
    }
   }
