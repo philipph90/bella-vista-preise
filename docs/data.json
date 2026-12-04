@@ -1,17 +1,17 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-03T20:57:35+00:00",
+  "zeit": "2026-12-04T06:59:32+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 943,
-     "abflug": "2027-02-17",
-     "rueckkehr": "2027-02-24",
+     "preis": 947,
+     "abflug": "2027-02-24",
+     "rueckkehr": "2027-03-03",
      "naechte": 7,
      "notiz": "Corendon Airlines Europe · All Inclusive · Transfer inklusive",
-     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-17&returnDate=2027-02-24&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
+     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-24&returnDate=2027-03-03&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
      "preis": 881,
@@ -400,6 +400,17 @@
    "zeit": "2026-12-03T20:57:35+00:00",
    "woche": {
     "p": 943,
+    "e": null
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-04T06:59:32+00:00",
+   "woche": {
+    "p": 947,
     "e": null
    },
    "zehn": {
