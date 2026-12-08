@@ -1,28 +1,28 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-07T20:27:59+00:00",
+  "zeit": "2026-12-08T07:00:29+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 959,
-     "abflug": "2027-02-17",
-     "rueckkehr": "2027-02-24",
+     "preis": 960,
+     "abflug": "2027-02-24",
+     "rueckkehr": "2027-03-03",
      "naechte": 7,
-     "notiz": "Corendon Airlines Europe · All Inclusive · Transfer inklusive",
-     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-17&returnDate=2027-02-24&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
+     "notiz": "Corendon Airlines Europe · All Inclusive",
+     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-24&returnDate=2027-03-03&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
-     "preis": 909,
-     "flugPreis": 286,
-     "hotelPreis": 623,
-     "abflug": "2027-02-17",
-     "rueckkehr": "2027-02-24",
+     "preis": 935,
+     "flugPreis": 298,
+     "hotelPreis": 637,
+     "abflug": "2027-02-24",
+     "rueckkehr": "2027-03-03",
      "naechte": 7,
-     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (89 € pro Nacht)",
-     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-17%20through%202027-02-24&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA"
+     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (91 € pro Nacht)",
+     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-24%20through%202027-03-03&hl=de&curr=EUR",
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA"
     }
    },
    "zehn": {
@@ -531,6 +531,17 @@
    "woche": {
     "p": 959,
     "e": 909
+   },
+   "zehn": {
+    "p": 1256,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-08T07:00:29+00:00",
+   "woche": {
+    "p": 960,
+    "e": 935
    },
    "zehn": {
     "p": 1256,
