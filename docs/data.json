@@ -1,29 +1,28 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-08T15:13:35+00:00",
+  "zeit": "2026-12-08T19:59:12+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 970,
+     "preis": 959,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
-     "notiz": "Corendon Airlines Europe · All Inclusive",
+     "notiz": "Corendon Airlines Europe · All Inclusive · Transfer inklusive",
      "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-17&returnDate=2027-02-24&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
-     "preis": 935,
-     "flugPreis": 298,
-     "hotelPreis": 637,
-     "abflug": "2027-02-24",
-     "rueckkehr": "2027-03-03",
+     "preis": 897,
+     "flugPreis": 274,
+     "hotelPreis": 623,
+     "abflug": "2027-02-17",
+     "rueckkehr": "2027-02-24",
      "naechte": 7,
-     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (91 € pro Nacht)",
-     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-24%20through%202027-03-03&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA",
-     "stand": "2026-12-08T07:00:29+00:00"
+     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Reserving (89 € pro Nacht)",
+     "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-17%20through%202027-02-24&hl=de&curr=EUR",
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBESBwjrDxACGBgYBzICEAAqCQoFOgNFVVIaAA"
     }
    },
    "zehn": {
@@ -50,7 +49,6 @@
    }
   },
   "fehler": [
-   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -555,6 +553,17 @@
    "woche": {
     "p": 970,
     "e": null
+   },
+   "zehn": {
+    "p": 1312,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-08T19:59:12+00:00",
+   "woche": {
+    "p": 959,
+    "e": 897
    },
    "zehn": {
     "p": 1312,
