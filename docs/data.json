@@ -1,16 +1,16 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-09T07:31:52+00:00",
+  "zeit": "2026-12-09T15:30:36+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
    "woche": {
     "pauschal": {
-     "preis": 970,
+     "preis": 965,
      "abflug": "2027-02-17",
      "rueckkehr": "2027-02-24",
      "naechte": 7,
-     "notiz": "Corendon Airlines Europe · All Inclusive",
+     "notiz": "Corendon Airlines Europe · All Inclusive · Transfer inklusive",
      "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-17&returnDate=2027-02-24&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
@@ -28,12 +28,12 @@
    },
    "zehn": {
     "pauschal": {
-     "preis": 1318,
-     "abflug": "2027-01-27",
-     "rueckkehr": "2027-02-05",
-     "naechte": 9,
-     "notiz": "Flug mit 2 Umstiegen · All Inclusive · Transfer inklusive",
-     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-01-27&returnDate=2027-02-05&days=10&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
+     "preis": 1333,
+     "abflug": "2027-02-21",
+     "rueckkehr": "2027-03-01",
+     "naechte": 8,
+     "notiz": "Flug mit 2 Umstiegen · Lufthansa · All Inclusive",
+     "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-21&returnDate=2027-03-01&days=9&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
      "preis": 873,
@@ -50,8 +50,7 @@
    }
   },
   "fehler": [
-   "1 Woche: kein Flugpreis bei Google Flüge",
-   "10 Tage: kein Flugpreis bei Google Flüge",
+   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
  },
@@ -581,6 +580,17 @@
    },
    "zehn": {
     "p": 1318,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-09T15:30:36+00:00",
+   "woche": {
+    "p": 965,
+    "e": null
+   },
+   "zehn": {
+    "p": 1333,
     "e": null
    }
   }
