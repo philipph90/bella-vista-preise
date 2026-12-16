@@ -1,6 +1,6 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-16T14:41:25+00:00",
+  "zeit": "2026-12-16T19:29:53+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
@@ -14,16 +14,15 @@
      "url": "https://urlaub.check24.de/suche/angebot?airport=GRZ&transportType=flight&roomAllocation=A&departureDate=2027-02-24&returnDate=2027-03-03&days=8&page=1&pageArea=package&areaId=673&hotelId=8541&ds=h&offerSort=price&areaSort=topregion"
     },
     "getrennt": {
-     "preis": 848,
-     "flugPreis": 274,
-     "hotelPreis": 574,
+     "preis": 689,
+     "flugPreis": 276,
+     "hotelPreis": 413,
      "abflug": "2027-02-24",
      "rueckkehr": "2027-03-03",
      "naechte": 7,
-     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über Clicktrip.com (82 € pro Nacht)",
+     "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über trivago DEALS (59 € pro Nacht, nur Frühstück)",
      "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-24%20through%202027-03-03&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA",
-     "stand": "2026-12-15T20:10:50+00:00"
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA"
     }
    },
    "zehn": {
@@ -50,8 +49,6 @@
    }
   },
   "fehler": [
-   "1 Woche: kein Flugpreis bei Google Flüge",
-   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Flugpreis bei Google Flüge",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
@@ -826,11 +823,30 @@
     "p": 1222,
     "e": null
    }
+  },
+  {
+   "zeit": "2026-12-16T19:29:53+00:00",
+   "woche": {
+    "p": 972,
+    "e": 689
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
   }
  ],
  "alarm": {
   "woche": 750,
   "zehn": 1000
  },
- "gemeldet": {}
+ "gemeldet": {
+  "woche": 689
+ },
+ "alarmMeldung": {
+  "zeit": "2026-12-16T19:29:53+00:00",
+  "texte": [
+   "1 Woche: 689 € (Flug und Hotel einzeln, Mi, 24.02.2027 bis Mi, 03.03.2027). Ihre Grenze: 750 €."
+  ]
+ }
 }
