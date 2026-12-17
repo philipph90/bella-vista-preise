@@ -1,6 +1,6 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-16T19:29:53+00:00",
+  "zeit": "2026-12-17T06:40:24+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
@@ -22,7 +22,8 @@
      "naechte": 7,
      "notiz": "Flug: Direktflug · Corendon Airlines Europe · Hotel über trivago DEALS (59 € pro Nacht, nur Frühstück)",
      "flugUrl": "https://www.google.com/travel/flights?q=Flights%20from%20GRZ%20to%20HRG%20on%202027-02-24%20through%202027-03-03&hl=de&curr=EUR",
-     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA"
+     "hotelUrl": "https://www.google.com/travel/hotels/entity/ChcIkq6L_6eHjdASGgsvZy8xdGhqNzY1ZhAB/prices?hl=de&gl=at&curr=EUR&ts=CAESBgoCCAMQABogCgIaABIaEhQKBwjrDxACGBgSBwjrDxADGAMYBzICEAAqCQoFOgNFVVIaAA",
+     "stand": "2026-12-16T19:29:53+00:00"
     }
    },
    "zehn": {
@@ -49,6 +50,8 @@
    }
   },
   "fehler": [
+   "1 Woche: kein Flugpreis bei Google Flüge",
+   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Flugpreis bei Google Flüge",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
@@ -834,19 +837,22 @@
     "p": 1222,
     "e": null
    }
+  },
+  {
+   "zeit": "2026-12-17T06:40:24+00:00",
+   "woche": {
+    "p": 972,
+    "e": null
+   },
+   "zehn": {
+    "p": 1222,
+    "e": null
+   }
   }
  ],
  "alarm": {
   "woche": 750,
   "zehn": 1000
  },
- "gemeldet": {
-  "woche": 689
- },
- "alarmMeldung": {
-  "zeit": "2026-12-16T19:29:53+00:00",
-  "texte": [
-   "1 Woche: 689 € (Flug und Hotel einzeln, Mi, 24.02.2027 bis Mi, 03.03.2027). Ihre Grenze: 750 €."
-  ]
- }
+ "gemeldet": {}
 }
