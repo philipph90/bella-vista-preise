@@ -1,6 +1,6 @@
 {
  "ergebnis": {
-  "zeit": "2026-12-22T19:40:45+00:00",
+  "zeit": "2026-12-23T06:46:21+00:00",
   "von": "2027-01-25",
   "bis": "2027-03-05",
   "gruppen": {
@@ -51,7 +51,6 @@
   },
   "fehler": [
    "1 Woche: kein Flugpreis bei Google Flüge",
-   "1 Woche: kein Hotelpreis bei Google Hotels",
    "10 Tage: kein Flugpreis bei Google Flüge",
    "10 Tage: kein Hotelpreis bei Google Hotels"
   ]
@@ -1027,6 +1026,17 @@
   },
   {
    "zeit": "2026-12-22T19:40:45+00:00",
+   "woche": {
+    "p": 972,
+    "e": null
+   },
+   "zehn": {
+    "p": 1223,
+    "e": null
+   }
+  },
+  {
+   "zeit": "2026-12-23T06:46:21+00:00",
    "woche": {
     "p": 972,
     "e": null
